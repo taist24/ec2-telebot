@@ -1,0 +1,30 @@
+{
+  "name": "ec2-telebot",
+  "version": "1.0.0",
+  "description": "Manage EC2 server using Telegram BOT",
+  "keywords": [
+    "aws",
+    "ec2",
+    "telegram",
+    "bot"
+  ],
+  "homepage": "https://github.com/taist24/ec2-telebot#readme",
+  "bugs": {
+    "url": "https://github.com/taist24/ec2-telebot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taist24/ec2-telebot.git"
+  },
+  "license": "ISC",
+  "author": "tailoristiyak303@gmail.com",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ec2": "^3.883.0",
+    "axios": "^1.11.0"
+  }
+}
